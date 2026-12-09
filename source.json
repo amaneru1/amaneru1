@@ -1,0 +1,20 @@
+{
+    "name":"amaneru1",
+    "id":"com.amaneru1.vpm-listing",
+    "url":"https://amaneru1.github.io/amaneru1/index.json",
+    "author":{
+        "email":"kageroaki@gmail.com",
+        "name":"amaneru1",
+        "url":"https://github.com/amaneru1"
+    },
+    "description":"改変済みアバターの衣装・小物・各種設定を別Prefabへワンクリックで一括引っ越しできるエディタ拡張ツール",
+    "infoLink":{
+        "url":"http://github.com/amaneru1/amaneru1-tool",
+        "text":"View on GitHub"
+    },
+    "bannerUrl":"banner.png",
+    "githubRepos":[
+        "amaneru1/amaneru1-tool"
+    ],
+    "packages":[]
+}
